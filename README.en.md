@@ -65,7 +65,7 @@ From book 51 on, the groups are generated plans: their members exist, and you bu
 
 ## What is in a book?
 
-Every HFT has a free book. Step by step it shows how to build a strategy with it on paper, and how to handle tax on the development.
+Every HFT comes with a book. Step by step it shows how to build a strategy with it on paper, and how to handle tax on the development.
 
 1. **You start it.** You run a made-up day on your own computer. No exchange account is needed.
 2. **You understand it.** The program has seven sockets, and each answers one question. We go through it piece by piece.
@@ -74,16 +74,15 @@ Every HFT has a free book. Step by step it shows how to build a strategy with it
 5. **You measure it.** A hundred days on a market where there is something to find, and a hundred where there is not. On the second one it has to lose.
 6. **You pay your tax.** The program also does the yearly crypto calculation under the Hungarian rule, and the book tells you what to keep.
 
-A single HTML file in Hungarian, English or French, readable without a network. The program inside is 550 lines of TypeScript and installs no packages. The first 50 books are [free to download from GitHub](https://github.com/DRG-INT/hftstra-konyvek/tree/main/KONYVEK/EN): save the file and open it in your browser.
+A single HTML file in Hungarian, English or French, readable without a network. The program inside is 550 lines of TypeScript and installs no packages.
 
 ## Payment and tax
 
-- **The book is free.** You pay only for the HFT.
 - **Offer first, payment after.** Write to us, and you will receive the price, the contents, the way of delivery and the terms of withdrawal in writing. Do not send money before that.
 - **BTC is fine too.** You receive the address only in the written offer. We never ask for recovery words or private keys.
 - **Tax, if you pay in BTC.** [Crypto and tax in five sentences](fejezet/free-chapter.md#crypto-and-tax-in-five-sentences)
 
-Write to us at [facebook.com/Milstrat](https://www.facebook.com/Milstrat): which HFT interests you, and how you would pay.
+Write to us at [facebook.com/Milstrat](https://www.facebook.com/Milstrat): which book interests you, in which language you would like it, and how you would pay.
 
 ## Library
 
@@ -103,4 +102,4 @@ Books by Milstrat that are free to read, each in its own repository. Most of the
 
 © 2026 Milstrat. The contents of the `fejezet` folder may be passed on freely. All other text and images are protected by copyright. The fonts (`oldal/betuk`) may be used under the SIL Open Font License 1.1.
 
-The `oldal` folder holds the source of the landing page. The books are in the [hftstra-konyvek](https://github.com/DRG-INT/hftstra-konyvek) repository. They are free to read, but may be passed on or republished only with the written permission of Milstrat.
+The `oldal` folder holds the source of the landing page. The books that come with the HFTs go to the buyers and are not in this repository.

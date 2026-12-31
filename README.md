@@ -65,7 +65,7 @@ Az 51. könyvtől a csoportok generált tervek: a tagjaik megvannak, az összek�
 
 ## Mi van egy könyvben?
 
-Minden HFT-hez tartozik egy ingyenes könyv. Lépésről lépésre megmutatja, hogyan építesz vele stratégiát papíron, és hogyan adózol a fejlesztés után.
+Minden HFT-hez jár egy könyv. Lépésről lépésre megmutatja, hogyan építesz vele stratégiát papíron, és hogyan adózol a fejlesztés után.
 
 1. **Elindítod.** Egy kitalált napot futtatsz a saját gépeden. Tőzsdei számla nem kell hozzá.
 2. **Megérted.** A program hét foglalatból áll, és mindegyik egy kérdésre felel. Darabonként végigmegyünk rajta.
@@ -74,16 +74,15 @@ Minden HFT-hez tartozik egy ingyenes könyv. Lépésről lépésre megmutatja, h
 5. **Megméred.** Száz nap olyan piacon, ahol van mit találni, és száz olyanon, ahol nincs. Az utóbbin veszítenie kell.
 6. **Adózol.** A program az éves kriptós számítást is elvégzi a magyar szabály szerint, a könyv pedig leírja, mit őrizz meg.
 
-Egyetlen HTML-fájl magyarul, angolul vagy franciául, hálózat nélkül is olvasható. A benne lévő program 550 sor TypeScript, és semmilyen csomagot nem telepít. Az első 50 könyv [ingyen letölthető a GitHubról](https://github.com/DRG-INT/hftstra-konyvek/tree/main/KONYVEK/HU): töltsd le a fájlt, és nyisd meg a böngésződben.
+Egyetlen HTML-fájl magyarul, angolul vagy franciául, hálózat nélkül is olvasható. A benne lévő program 550 sor TypeScript, és semmilyen csomagot nem telepít.
 
 ## Fizetés és adó
 
-- **A könyv ingyenes.** Fizetni csak a HFT-ért kell.
 - **Előbb ajánlat, utána fizetés.** Írj nekünk, és írásban kapod meg az árat, a tartalmat, az átadás módját és az elállás feltételeit. Addig ne küldj pénzt.
 - **BTC-vel is lehet.** A címet csak az írásos ajánlatban kapod meg. Helyreállító szavakat vagy privát kulcsot soha nem kérünk.
 - **Adó, ha BTC-vel fizetsz.** [Kriptó és adó, öt mondatban](fejezet/ingyenes-fejezet.md#kriptó-és-adó-öt-mondatban)
 
-Írd meg a [facebook.com/Milstrat](https://www.facebook.com/Milstrat) oldalon, melyik HFT érdekel, és mivel fizetnél.
+Írd meg a [facebook.com/Milstrat](https://www.facebook.com/Milstrat) oldalon, melyik könyv érdekel, milyen nyelven kéred, és mivel fizetnél.
 
 ## Könyvtár
 
@@ -103,4 +102,4 @@ A Milstrat szabadon olvasható könyvei, mindegyik külön repóban:
 
 © 2026 Milstrat. A `fejezet` mappa tartalma szabadon továbbadható. Minden más szöveg és kép jogvédett. A betűk (`oldal/betuk`) a SIL Open Font License 1.1 szerint használhatók.
 
-Az `oldal` mappában a nyitólap forrása van. A könyvek a [hftstra-konyvek](https://github.com/DRG-INT/hftstra-konyvek) repóban vannak. Ingyen olvashatók, de továbbadni vagy újra közzétenni csak a Milstrat írásos engedélyével szabad őket.
+Az `oldal` mappában a nyitólap forrása van. A HFT-khez járó könyveket a vevők kapják, ebben a repóban nincsenek benne.

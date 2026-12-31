@@ -65,7 +65,7 @@ Les 50 premiers livres portent chacun sur un HFT. Viennent ensuite les paires et
 
 ## Que contient un livre ?
 
-Chaque HFT a son livre gratuit. Pas à pas, il montre comment bâtir une stratégie avec lui sur papier, et comment payer l’impôt sur le développement.
+Chaque HFT est accompagné d’un livre. Pas à pas, il montre comment bâtir une stratégie avec lui sur papier, et comment payer l’impôt sur le développement.
 
 1. **Vous le lancez.** Vous exécutez une journée inventée sur votre ordinateur. Aucun compte en bourse n’est nécessaire.
 2. **Vous le comprenez.** Le programme a sept emplacements, et chacun répond à une question. Nous le parcourons pièce par pièce.
@@ -74,16 +74,15 @@ Chaque HFT a son livre gratuit. Pas à pas, il montre comment bâtir une straté
 5. **Vous le mesurez.** Cent journées sur un marché où il y a quelque chose à trouver, et cent où il n’y a rien. Sur le second, il doit perdre.
 6. **Vous payez l’impôt.** Le programme fait aussi le calcul annuel des crypto-actifs selon la règle hongroise, et le livre dit ce qu’il faut garder.
 
-Un seul fichier HTML en hongrois, en anglais ou en français, lisible sans réseau. Le programme qu’il contient compte 550 lignes de TypeScript et n’installe aucun paquet. Les 50 premiers livres se [téléchargent gratuitement sur GitHub](https://github.com/DRG-INT/hftstra-konyvek/tree/main/KONYVEK/FR) : enregistrez le fichier et ouvrez-le dans votre navigateur.
+Un seul fichier HTML en hongrois, en anglais ou en français, lisible sans réseau. Le programme qu’il contient compte 550 lignes de TypeScript et n’installe aucun paquet.
 
 ## Paiement et impôt
 
-- **Le livre est gratuit.** Vous ne payez que le HFT.
 - **L’offre d’abord, le paiement ensuite.** Écrivez-nous : vous recevrez par écrit le prix, le contenu, le mode de livraison et les conditions de rétractation. N’envoyez pas d’argent avant.
 - **En BTC aussi.** Vous ne recevez l’adresse que dans l’offre écrite. Nous ne demandons jamais de mots de récupération ni de clé privée.
 - **L’impôt, si vous payez en BTC.** [Crypto et impôt en cinq phrases](fejezet/chapitre-gratuit.md#crypto-et-impôt-en-cinq-phrases)
 
-Écrivez-nous sur [facebook.com/Milstrat](https://www.facebook.com/Milstrat) : quel HFT vous intéresse et comment vous paieriez.
+Écrivez-nous sur [facebook.com/Milstrat](https://www.facebook.com/Milstrat) : quel livre vous intéresse, dans quelle langue vous le souhaitez et comment vous paieriez.
 
 ## Bibliothèque
 
@@ -103,4 +102,4 @@ Les livres de Milstrat en lecture libre, chacun dans son propre dépôt. La plup
 
 © 2026 Milstrat. Le contenu du dossier `fejezet` peut être transmis librement. Tous les autres textes et images sont protégés par le droit d’auteur. Les polices (`oldal/betuk`) s’utilisent selon la SIL Open Font License 1.1.
 
-Le dossier `oldal` contient le code source de la page d’accueil. Les livres se trouvent dans le dépôt [hftstra-konyvek](https://github.com/DRG-INT/hftstra-konyvek). Leur lecture est gratuite, mais ils ne peuvent être transmis ou republiés qu’avec l’accord écrit de Milstrat.
+Le dossier `oldal` contient le code source de la page d’accueil. Les livres qui accompagnent les HFT sont remis aux acheteurs et ne se trouvent pas dans ce dépôt.
