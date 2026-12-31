@@ -136,7 +136,7 @@ code, pre { font-family: "Konyv Mono", ui-monospace, Menlo, Consolas, monospace;
 .jelek { list-style: none; padding: 0; margin: 0; font-size: 1rem; line-height: 1.7; }
 .jelek li { padding-left: 1.3em; text-indent: -1.3em; }
 .jelek b { display: inline-block; width: 1.03em; text-indent: 0; color: var(--rez); font-family: "Konyv Mono", monospace; }
-.polcok { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 15.5rem), 1fr)); gap: 2.6rem 0; align-items: end; }
+.polcok { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 16.2rem), 1fr)); gap: 2.6rem 0; align-items: end; }
 .polcok > div { align-self: start; padding-right: 1.4rem; }
 .polc { padding: 0 .7rem; border-bottom: .95rem solid #7a4c30; box-shadow: 0 .5rem .8rem -.3rem #000a; }
 .polc h3, .polc p { padding-inline: .2rem; }
@@ -149,7 +149,7 @@ code, pre { font-family: "Konyv Mono", ui-monospace, Menlo, Consolas, monospace;
 
 .gerinc {
   display: grid;
-  grid-template-columns: 2.4rem 1fr 2.4rem;
+  grid-template-columns: 1.3rem 1fr 1.6rem;
   align-items: center;
   width: 100%;
   min-height: 2.75rem;
